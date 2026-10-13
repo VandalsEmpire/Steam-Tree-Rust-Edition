@@ -182,7 +182,7 @@ Todas as árvores implementam:
 - [x] AVL
 - [x] Medição de altura × elementos e script do gráfico
 - [x] Métricas por operação (inserir, buscar, remover) e gráficos de desempenho
-- [ ] Slides e apresentação
+- [x] Slides e apresentação
 
 ## Referências
 
